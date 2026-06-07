@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: "Epilogue", sans-serif;
+}
+
+.container {
+    max-width: 1196px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+header nav {
+    padding: 24px 0;
+}
+
+header .menu a {
+    color: #2d2d2d;
+    font-size: 17px;
+    line-height: 159%;
+    margin: 0 12px;
+}
+
+
+
+
+
+
+.align-center {
+    align-items: center;
+}
+
+
+.hero-section {
+    padding: 80px 0;
+}
+
+
+.hero-text {
+    flex: 0 0 50%; 
+}
+
+.hero-img-box {
+    flex: 0 0 45%; 
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.hero-text .subtitle {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2d2d2d;
+    margin-bottom: 12px;
+}
+
+.hero-text h1 {
+    font-size: 65px; /* Taken straight from the 'H1 - Mobile: 65/Auto' text label in front.jpg */
+    font-weight: 700;
+    color: #2d2d2d;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.hero-text p {
+    font-size: 17px; /* Taken straight from the 'Body text - 17/27' label in front.jpg */
+    line-height: 159%; /* Keeps your line-height scale uniform with your menu links text */
+    color: #6b7280;
+    margin-bottom: 36px;
+}
+
+
+.hero-btn {
+    display: inline-block;
+    background-color: #2d2d2d;
+    color: #ffffff;
+    padding: 24px 64px; 
+    /*font-size: 17px;
+    font-weight: 600;
+    transition: background 0.2s ease-in-out;*/
+}
+
+.hero-btn:hover {
+    background-color: #000000;
+}
+
+
+.hero-img-box img {
+    max-width: 100%;
+    height: auto;
+}
