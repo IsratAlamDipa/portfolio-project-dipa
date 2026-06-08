@@ -76,7 +76,7 @@ header .menu a {
 }
 
 .hero-text h1 {
-    font-size: 65px; /* Taken straight from the 'H1 - Mobile: 65/Auto' text label in front.jpg */
+    font-size: 65px; 
     font-weight: 700;
     color: #2d2d2d;
     line-height: 1.1;
@@ -84,8 +84,8 @@ header .menu a {
 }
 
 .hero-text p {
-    font-size: 17px; /* Taken straight from the 'Body text - 17/27' label in front.jpg */
-    line-height: 159%; /* Keeps your line-height scale uniform with your menu links text */
+    font-size: 17px; 
+    line-height: 159%; 
     color: #6b7280;
     margin-bottom: 36px;
 }
@@ -96,9 +96,6 @@ header .menu a {
     background-color: #2d2d2d;
     color: #ffffff;
     padding: 24px 64px; 
-    /*font-size: 17px;
-    font-weight: 600;
-    transition: background 0.2s ease-in-out;*/
 }
 
 .hero-btn:hover {
